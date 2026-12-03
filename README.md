@@ -60,7 +60,7 @@ sequence, producing `mosfet.str`, `mosfet1.log`/`mosfet2.log`/`mosfet3.log`,
 and the extracted `idvd_vg*.dat` files.
 
 **Without Silvaco access (MATLAB only):**
-Sample `.dat` output files are included in this repo — open
+Sample `.dat` output files are included in this repo - open
 `1- MOSFET Matlab/plot_mosfet_idvd.m` in MATLAB and run it directly to
 reproduce the plots from the pre-generated data.
 
@@ -71,10 +71,12 @@ source/drain implant) is the technique that made scaled MOSFETs
 manufacturable: the poly gate itself acts as an implant mask, so the
 source/drain edges align to the gate with no separate lithography step and
 no risk of gate-to-junction misalignment. This project walks through that
-exact sequence — oxidation, poly deposition/patterning, self-aligned
-implant, contact formation — and pairs it with a full DC electrical
+exact sequence: oxidation, poly deposition/patterning, self-aligned
+implant, contact formation and pairs it with a full DC electrical
 characterization to close the loop between process parameters and device
 behavior.
+
+
 
 ## Repository Structure
 
